@@ -365,6 +365,10 @@ div[data-testid="stAlert"] {
         2px 2px 0px #DCD4F2,
         4px 4px 0px #C4B6E8;
 }
+/* Hide Streamlit toolbar */
+[data-testid="stToolbar"] {
+    display: none !important;
+}
 </style>
 
 
