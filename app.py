@@ -6,7 +6,7 @@ import streamlit as st
 # ---------------------------------
 
 st.set_page_config(
-    page_title="PLAYLET - Let's Play With Letters",
+    page_title="LETTPLAY - Let's Play With Letters",
     page_icon="📖",
     layout="centered"
 )
@@ -488,7 +488,7 @@ if "page" not in st.session_state:
 if st.session_state.page == "home":
 
     st.markdown(
-        "<h1 style='text-align:center; font-size:65px;'>playlet.</h1>",
+        "<h1 style='text-align:center; font-size:65px;'>lettplay.</h1>",
         unsafe_allow_html=True
     )
 
@@ -674,7 +674,7 @@ st.markdown("---")
 
 st.markdown(
     "<p style='text-align:center; color:#755044; "
-    "font-family:Georgia;'>playlet. — let's play with letters.</p>",
+    "font-family:Georgia;'>lettplay. — let's play with letters.</p>",
     unsafe_allow_html=True
 )
 

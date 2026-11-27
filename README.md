@@ -1,6 +1,6 @@
-# PLAYLET – Let's Play With Letters
+# LETTPLAY – Let's Play With Letters
 
-PLAYLET is an interactive web application developed using Python and Streamlit. It allows users to explore two interesting word concepts: Palindromes and Anagrams.
+LETTPLAY is an interactive web application developed using Python and Streamlit. It allows users to explore two interesting word concepts: Palindromes and Anagrams.
 
 ## Features
 
@@ -42,7 +42,7 @@ Checks whether two words contain the same letters arranged in a different order.
 
 ## Project Purpose
 
-PLAYLET aims to make learning about palindromes and anagrams interactive, simple and enjoyable through a user-friendly interface.
+LETTPLAY aims to make learning about palindromes and anagrams interactive, simple and enjoyable through a user-friendly interface.
 
 ## Project Team
 
@@ -51,5 +51,5 @@ PLAYLET aims to make learning about palindromes and anagrams interactive, simple
 - Ankeeta Patil
 
 **Course:** Introduction to Computer Science and Engineering
-**Project:** PLAYLET – Let's Play With Letters
+**Project:** LETTPLAY – Let's Play With Letters
 **College:** MSRUAS
