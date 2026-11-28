@@ -365,9 +365,17 @@ div[data-testid="stAlert"] {
         2px 2px 0px #DCD4F2,
         4px 4px 0px #C4B6E8;
 }
-/* Hide Streamlit toolbar */
-[data-testid="stToolbar"] {
+/* Hide Streamlit toolbar and header controls */
+[data-testid="stToolbar"],
+[data-testid="stHeaderActionElements"],
+[data-testid="stDecoration"],
+.stDeployButton {
     display: none !important;
+}
+
+/* Hide GitHub and menu controls */
+header [data-testid="stToolbar"] {
+    visibility: hidden !important;
 }
 </style>
 
@@ -476,6 +484,28 @@ def are_anagrams(word1, word2):
     else:
         return False
 
+#--------------------------------
+# * BACKGROUND COLOUR FUNCTION
+#--------------------------------
+
+def show_message(message, bg_color):
+    st.markdown(
+        f"""
+        <div style="
+            background-color: {bg_color};
+            color: #49202F;
+            padding: 14px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #D58B9D;
+            font-size: 14px;
+        ">
+            {message}
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
+
 
 # ---------------------------------
 # 6. SCREEN NAVIGATION
@@ -578,13 +608,13 @@ elif st.session_state.page == "palindrome":
     if st.button("Check Palindrome", use_container_width=True):
 
         if word.strip() == "":
-            st.warning("Please enter a word first.")
+            show_message("Please enter a word first.", "#F8E7A1")
 
         elif is_palindrome(word):
-            st.success("It's a palindrome! The mirror agrees ♡")
+            show_message("It's a palindrome! The mirror agrees ♡", "#DCE8D5")
 
         else:
-            st.info("Not a palindrome. Try another word!")
+             show_message("Not a palindrome. Try another word!", "#E8DDF2")
 
 
 # ---------------------------------
@@ -659,14 +689,16 @@ Same letters, a different arrangement.
 
     if st.button("Check Anagram", use_container_width=True):
 
+        
         if word1.strip() == "" or word2.strip() == "":
-            st.warning("Please enter both words.")
+            show_message("Please enter both words.", "#F8E7A1")
 
         elif are_anagrams(word1, word2):
-            st.success("It's an anagram! The letters match ♡")
+            show_message("It's an anagram! The letters match ♡", "#DCE8D5")
 
         else:
-            st.info("These words are not anagrams. Try again!")
+            show_message("These words are not anagrams. Try again!", "#E8DDF2")
+
 
 
 
